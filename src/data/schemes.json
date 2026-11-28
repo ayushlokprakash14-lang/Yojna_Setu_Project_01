@@ -1,0 +1,725 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "shortName": "PM-KISAN",
+    "department": "Ministry of Agriculture & Farmers Welfare, Government of India",
+    "level": "Central",
+    "primaryCategory": "Farmer Assistance",
+    "categories": ["Central Government", "Farmer Assistance", "Financial Assistance"],
+    "description": "Direct income support scheme providing financial assistance to landholding farmer families across India to meet agricultural and domestic expenses.",
+    "benefits": [
+      "Direct Benefit Transfer (DBT) of ₹6,000 per year in three equal four-monthly instalments of ₹2,000.",
+      "Funds credited directly to Aadhaar-seeded bank accounts of eligible landholding families."
+    ],
+    "eligibilitySummary": [
+      "Applicant must belong to an eligible landholding farmer family.",
+      "Institutional landholders and higher-income tax-paying categories are excluded under official scheme exclusions.",
+      "Applicable across all Indian States and Union Territories."
+    ],
+    "incomeNote": "Income-tax payers and high-income salaried/constitutional office holders are excluded (indicative household threshold used here for screening).",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (e.g., Aadhaar / e-KYC)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Landholding / Domicile Record", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": false }
+    ],
+    "applicationProcess": [
+      "Verify land records and bank account Aadhaar seeding.",
+      "Register online through the PM-KISAN portal or visit a local Common Service Centre (CSC) / Village Revenue Officer.",
+      "Complete mandatory e-KYC verification and track beneficiary status."
+    ],
+    "officialUrl": "https://pmkisan.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "maxAnnualIncome": 500000,
+      "requiredStatuses": ["Farmer"]
+    }
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "shortName": "PMFBY Crop Insurance",
+    "department": "Ministry of Agriculture & Farmers Welfare, Government of India",
+    "level": "Central",
+    "primaryCategory": "Farmer Assistance",
+    "categories": ["Central Government", "Farmer Assistance", "Financial Assistance"],
+    "description": "Crop insurance programme offering financial protection to farmers against non-preventable natural risks from pre-sowing to post-harvest stages.",
+    "benefits": [
+      "Low capped farmer premium rates (typically 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops).",
+      "Claim settlement coverage for localized calamities, prevented sowing, and post-harvest crop losses."
+    ],
+    "eligibilitySummary": [
+      "Open to all farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+      "Must be enrolled before seasonal cut-off dates."
+    ],
+    "incomeNote": "No annual income cap.",
+    "stateApplicability": "All India (Participating States & UTs)",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Land Possession / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Applicant Signature", "vaultCategory": "Signature", "mandatory": false }
+    ],
+    "applicationProcess": [
+      "Check notified crops and seasonal cut-off dates for your district on the PMFBY portal.",
+      "Apply via bank branch, CSC centre, or the PMFBY Crop Insurance portal.",
+      "Retain policy receipt for claim tracking."
+    ],
+    "officialUrl": "https://pmfby.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "requiredStatuses": ["Farmer"]
+    }
+  },
+  {
+    "id": "nsp-post-matric",
+    "name": "National Scholarship Portal — Central Sector & Post-Matric Scholarships",
+    "shortName": "NSP Post-Matric Scholarship",
+    "department": "Ministry of Education & Ministry of Social Justice / Tribal Affairs / Minority Affairs",
+    "level": "Central",
+    "primaryCategory": "Student Scholarships",
+    "categories": ["Central Government", "Student Scholarships", "Financial Assistance"],
+    "description": "Umbrella central portal hosting merit-cum-means and post-matric scholarships for students pursuing higher secondary, undergraduate, and postgraduate studies.",
+    "benefits": [
+      "Annual maintenance allowance and tuition fee reimbursement depending on specific scholarship sub-scheme.",
+      "Direct Benefit Transfer to verified student bank accounts."
+    ],
+    "eligibilitySummary": [
+      "Must be a student enrolled in Class 11/12, Diploma, Undergraduate, or Postgraduate programme.",
+      "Family annual income generally must be within ₹2,50,000 to ₹4,50,000 depending on the specific NSP scheme (₹2,50,000 indicative screening limit used).",
+      "Requires passing previous qualifying examination."
+    ],
+    "incomeNote": "Indicative family income limit up to ₹2,50,000 per annum (varies by specific NSP ministry sub-scheme).",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Family Income Certificate", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "Previous Academic Marksheet", "vaultCategory": "Marksheet", "mandatory": true },
+      { "label": "Domicile Certificate", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Complete One-Time Registration (OTR) on the National Scholarship Portal.",
+      "Select the relevant post-matric or central sector scheme matching your course and category.",
+      "Upload required certificates and submit for Institute Nodal Officer (INO) verification."
+    ],
+    "officialUrl": "https://scholarships.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 15,
+      "maxAge": 32,
+      "states": ["All India"],
+      "maxAnnualIncome": 250000,
+      "minEducationLevel": "10th Pass",
+      "requiredStatuses": ["Student"]
+    }
+  },
+  {
+    "id": "aicte-pragati",
+    "name": "AICTE Pragati Scholarship Scheme for Girl Students",
+    "shortName": "AICTE Pragati (Girls)",
+    "department": "All India Council for Technical Education (AICTE), Ministry of Education",
+    "level": "Central",
+    "primaryCategory": "Student Scholarships",
+    "categories": ["Central Government", "Student Scholarships", "Women Empowerment"],
+    "description": "Technical education scholarship supporting girl students admitted to first or second year of AICTE-approved technical diploma or undergraduate degree courses.",
+    "benefits": [
+      "Financial assistance of ₹50,000 per annum for every year of study (up to 4 years for degree / 3 years for diploma).",
+      "Covers tuition fees, books, equipment, and incidental academic expenses."
+    ],
+    "eligibilitySummary": [
+      "Exclusively for female students.",
+      "Must be enrolled in a Diploma/ITI or Undergraduate technical degree programme.",
+      "Annual family income should not exceed ₹8,00,000."
+    ],
+    "incomeNote": "Annual family income up to ₹8,00,000.",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Family Income Certificate", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "10th / 12th Marksheet", "vaultCategory": "Marksheet", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true },
+      { "label": "Applicant Signature", "vaultCategory": "Signature", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Apply online via the National Scholarship Portal under AICTE schemes.",
+      "Upload admission confirmation, marksheets, and income certificate.",
+      "Institution verifies bonafide status before AICTE disbursement."
+    ],
+    "officialUrl": "https://scholarships.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 16,
+      "maxAge": 28,
+      "genders": ["Female"],
+      "states": ["All India"],
+      "maxAnnualIncome": 800000,
+      "allowedEducationLevels": ["12th Pass", "Diploma / ITI", "Undergraduate"],
+      "requiredStatuses": ["Student"]
+    }
+  },
+  {
+    "id": "pmmy-mudra",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "shortName": "PM MUDRA Loan",
+    "department": "Department of Financial Services, Ministry of Finance",
+    "level": "Central",
+    "primaryCategory": "Entrepreneurship & Startups",
+    "categories": ["Central Government", "Entrepreneurship & Startups", "Financial Assistance"],
+    "description": "Collateral-free micro and small business credit scheme providing institutional loans to non-corporate, non-farm small/micro enterprises.",
+    "benefits": [
+      "Collateral-free business loans across Shishu (up to ₹50,000), Kishore (₹50,001 to ₹5 lakh), and Tarun categories.",
+      "Accessible through public/private sector banks, RRBs, Small Finance Banks, and NBFC-MFIs."
+    ],
+    "eligibilitySummary": [
+      "Indian citizens aged 18 and above with a viable non-farm micro or small business plan.",
+      "Suitable for entrepreneurs, small shopkeepers, artisans, service providers, and self-employed workers."
+    ],
+    "incomeNote": "No strict upper family income limit; assessed on business viability and credit norms.",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Residence / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true },
+      { "label": "Business Quotation / Supporting Document", "vaultCategory": "Other", "mandatory": false }
+    ],
+    "applicationProcess": [
+      "Prepare a concise business plan and machinery/working-capital estimate.",
+      "Apply online via JanSamarth / MUDRA partner bank or visit a nearby scheduled bank branch.",
+      "Complete KYC and lender verification for loan sanction."
+    ],
+    "officialUrl": "https://www.mudra.org.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "maxAge": 65,
+      "states": ["All India"],
+      "requiredStatuses": ["Business / Entrepreneur", "Self-Employed / Unorganised"]
+    }
+  },
+  {
+    "id": "stand-up-india",
+    "name": "Stand-Up India Scheme",
+    "shortName": "Stand-Up India",
+    "department": "Department of Financial Services, Ministry of Finance",
+    "level": "Central",
+    "primaryCategory": "Entrepreneurship & Startups",
+    "categories": ["Central Government", "Entrepreneurship & Startups", "Women Empowerment", "Financial Assistance"],
+    "description": "Facilitates bank loans between ₹10 lakh and ₹1 crore for setting up a greenfield enterprise in manufacturing, services, agri-allied, or trading sectors.",
+    "benefits": [
+      "Composite bank loan from ₹10 lakh up to ₹1 crore with repayment period up to 7 years.",
+      "Dedicated handholding support and online project report assistance through the Stand-Up Mitra portal."
+    ],
+    "eligibilitySummary": [
+      "Applicant must be a Woman entrepreneur OR belong to SC/ST category.",
+      "Minimum age 18 years; enterprise must be a first-time (greenfield) venture.",
+      "Non-individual enterprises must have at least 51% shareholding held by a Woman or SC/ST entrepreneur."
+    ],
+    "incomeNote": "No fixed annual income ceiling; applicant should not be a defaulter to any bank/FI.",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Address / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true },
+      { "label": "Project Report / Supporting Proof", "vaultCategory": "Other", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Register on the Stand-Up Mitra portal to connect with Lead District Managers and participating banks.",
+      "Prepare greenfield project proposal and KYC documents.",
+      "Submit loan application at a scheduled commercial bank branch."
+    ],
+    "officialUrl": "https://www.standupmitra.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "requiredStatuses": ["Business / Entrepreneur", "Self-Employed / Unorganised"],
+      "socialCategories": ["SC", "ST"],
+      "genders": ["Female"],
+      "strictSocialCategory": false
+    }
+  },
+  {
+    "id": "startup-india-seed",
+    "name": "Startup India Seed Fund Scheme (SISFS)",
+    "shortName": "Startup India Seed Fund",
+    "department": "Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce & Industry",
+    "level": "Central",
+    "primaryCategory": "Entrepreneurship & Startups",
+    "categories": ["Central Government", "Entrepreneurship & Startups"],
+    "description": "Provides early-stage financial assistance to DPIIT-recognised startups for proof of concept, prototype development, product trials, and market entry.",
+    "benefits": [
+      "Grant up to ₹20 lakh for validation of Proof of Concept, prototype development, or product trials.",
+      "Up to ₹50 lakh investment via convertible debentures or debt-linked instruments for market entry and commercialization."
+    ],
+    "eligibilitySummary": [
+      "Applicant must be building a DPIIT-recognised startup incorporated not more than 2 years ago at the time of application.",
+      "Startup must have a business idea to develop a product or service with market fit and viable commercialization."
+    ],
+    "incomeNote": "No personal family income limit; startup must not have received more than ₹10 lakh monetary support under other central/state schemes.",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Founder Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Pitch Deck / Incorporation Proof", "vaultCategory": "Other", "mandatory": true },
+      { "label": "Founder Photograph", "vaultCategory": "Photograph", "mandatory": false }
+    ],
+    "applicationProcess": [
+      "Obtain DPIIT Startup Recognition on the Startup India portal.",
+      "Select up to three eligible incubators under SISFS and submit online application.",
+      "Present pitch to the Incubator Seed Management Committee (ISMC) for evaluation."
+    ],
+    "officialUrl": "https://www.startupindia.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "minEducationLevel": "12th Pass",
+      "requiredStatuses": ["Business / Entrepreneur"]
+    }
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM Vishwakarma Yojana",
+    "shortName": "PM Vishwakarma",
+    "department": "Ministry of Micro, Small and Medium Enterprises (MSME)",
+    "level": "Central",
+    "primaryCategory": "Employment",
+    "categories": ["Central Government", "Employment", "Entrepreneurship & Startups", "Financial Assistance"],
+    "description": "End-to-end support scheme for traditional artisans and craftspeople working with their hands and tools across 18 recognized trades (carpentry, blacksmithing, tailoring, pottery, etc.).",
+    "benefits": [
+      "Recognition via PM Vishwakarma Certificate and ID card, plus basic and advanced skill training with daily stipend.",
+      "Toolkit incentive up to ₹15,000 and collateral-free enterprise credit support up to ₹3 lakh in two tranches at concessional interest."
+    ],
+    "eligibilitySummary": [
+      "Artisans or craftspeople aged 18 years or above working in self-employment in one of 18 traditional trades.",
+      "One member per family; government employees and their family members are excluded."
+    ],
+    "incomeNote": "No fixed income ceiling; excludes government service families.",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Residence / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Visit nearest Common Service Centre (CSC) with Aadhaar and bank passbook.",
+      "Complete biometric registration on the PM Vishwakarma portal.",
+      "Undergo 3-tier verification by Gram Panchayat/ULB, District Committee, and Screening Committee."
+    ],
+    "officialUrl": "https://pmvishwakarma.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "requiredStatuses": ["Self-Employed / Unorganised", "Business / Entrepreneur"]
+    }
+  },
+  {
+    "id": "mgnrega",
+    "name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "shortName": "MGNREGA",
+    "department": "Ministry of Rural Development, Government of India",
+    "level": "Central",
+    "primaryCategory": "Employment",
+    "categories": ["Central Government", "Employment", "Financial Assistance"],
+    "description": "Statutory livelihood security programme guaranteeing at least 100 days of wage employment in a financial year to rural households whose adult members volunteer for unskilled manual work.",
+    "benefits": [
+      "Legal guarantee of up to 100 days of paid wage employment per rural household per financial year.",
+      "Direct wage transfer to worker bank/post office accounts and unemployment allowance if work is not provided within 15 days."
+    ],
+    "eligibilitySummary": [
+      "Must be an adult member (18+ years) of a rural household.",
+      "Willing to undertake unskilled manual public works registered through the local Gram Panchayat."
+    ],
+    "incomeNote": "No income ceiling; designed for rural households seeking wage employment.",
+    "stateApplicability": "All India (Rural Areas)",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Rural Residence / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Apply for a Job Card at your local Gram Panchayat office (written or oral registration).",
+      "Receive verified MGNREGA Job Card within 15 days.",
+      "Submit dated application for work whenever employment is needed."
+    ],
+    "officialUrl": "https://nrega.nic.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "residenceTypes": ["Rural"],
+      "requiredStatuses": ["Job Seeker", "Self-Employed / Unorganised", "Farmer"]
+    }
+  },
+  {
+    "id": "ncs-portal",
+    "name": "National Career Service (NCS) — Employment & Skill Matching",
+    "shortName": "National Career Service",
+    "department": "Ministry of Labour & Employment, Government of India",
+    "level": "Central",
+    "primaryCategory": "Employment",
+    "categories": ["Central Government", "Employment"],
+    "description": "National digital employment exchange offering free job matching, career counselling, vocational guidance, and access to Model Career Centres across India.",
+    "benefits": [
+      "Free access to verified private and public sector job listings and job fairs.",
+      "Career counselling, skill provider discovery, and free online soft-skill training modules."
+    ],
+    "eligibilitySummary": [
+      "Open to all Indian job seekers, students, and workers aged 15 and above.",
+      "No income or social category restriction."
+    ],
+    "incomeNote": "No income restriction.",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": false },
+      { "label": "Latest Educational Marksheet", "vaultCategory": "Marksheet", "mandatory": false },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": false }
+    ],
+    "applicationProcess": [
+      "Register as a Job Seeker on the National Career Service portal.",
+      "Complete education, skill, and preferred job location details to generate an NCS ID.",
+      "Search vacancies, apply directly, or book a counselling session."
+    ],
+    "officialUrl": "https://www.ncs.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 15,
+      "states": ["All India"],
+      "requiredStatuses": ["Job Seeker", "Student", "Self-Employed / Unorganised", "Salaried / Employed"]
+    }
+  },
+  {
+    "id": "pmuy-ujjwala",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "shortName": "PM Ujjwala Yojana",
+    "department": "Ministry of Petroleum & Natural Gas, Government of India",
+    "level": "Central",
+    "primaryCategory": "Women Empowerment",
+    "categories": ["Central Government", "Women Empowerment", "Financial Assistance"],
+    "description": "Clean cooking fuel programme providing deposit-free LPG connections to adult women from economically weaker households lacking an existing LPG connection.",
+    "benefits": [
+      "Deposit-free LPG connection with financial support towards cylinder security deposit, pressure regulator, and installation.",
+      "Targeted refill subsidy support as notified by the government."
+    ],
+    "eligibilitySummary": [
+      "Applicant must be an adult woman aged 18 years or above.",
+      "Household must belong to eligible low-income / SECC / priority ration card categories without another LPG connection."
+    ],
+    "incomeNote": "Targeted at low-income / BPL / eligible priority households (indicative screening cap ₹2,00,000).",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Income / Ration Card Proof", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "Residence / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Apply online via the PMUY portal or submit KYC form at an authorised LPG distributor (Indane, Bharatgas, HP Gas).",
+      "Provide family composition and bank account details for verification.",
+      "Receive connection installation after deduplication check."
+    ],
+    "officialUrl": "https://pmuy.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "genders": ["Female"],
+      "states": ["All India"],
+      "maxAnnualIncome": 200000
+    }
+  },
+  {
+    "id": "pmay-urban",
+    "name": "Pradhan Mantri Awas Yojana — Urban (PMAY-U)",
+    "shortName": "PMAY Urban Housing",
+    "department": "Ministry of Housing and Urban Affairs, Government of India",
+    "level": "Central",
+    "primaryCategory": "Financial Assistance",
+    "categories": ["Central Government", "Financial Assistance"],
+    "description": "Affordable urban housing mission supporting Economically Weaker Section (EWS) and Low/Middle Income urban families without a pucca house.",
+    "benefits": [
+      "Central financial assistance or interest subsidy for construction, enhancement, or purchase of an affordable pucca house.",
+      "Preference for female ownership or joint female co-ownership in beneficiary households."
+    ],
+    "eligibilitySummary": [
+      "Urban resident family not owning a pucca house in any part of India.",
+      "EWS/LIG household income bands generally up to ₹6,00,000 per annum (varies by sub-vertical)."
+    ],
+    "incomeNote": "Indicative EWS/LIG urban household threshold up to ₹6,00,000 per annum.",
+    "stateApplicability": "All India (Urban Local Bodies)",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Household Income Certificate", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "Urban Residence / Domicile Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Verify eligibility vertical on the official PMAY-U portal or Urban Local Body (ULB) office.",
+      "Submit online citizen assessment or apply through CSC / participating lending institutions.",
+      "Track assessment verification and stage-wise assistance release."
+    ],
+    "officialUrl": "https://pmaymis.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 18,
+      "states": ["All India"],
+      "residenceTypes": ["Urban"],
+      "maxAnnualIncome": 600000
+    }
+  },
+  {
+    "id": "eshram-unorganised",
+    "name": "e-Shram National Database of Unorganised Workers",
+    "shortName": "e-Shram Card",
+    "department": "Ministry of Labour & Employment, Government of India",
+    "level": "Central",
+    "primaryCategory": "Financial Assistance",
+    "categories": ["Central Government", "Employment", "Financial Assistance"],
+    "description": "National registration platform providing unorganised sector workers with a Universal Account Number (UAN) to connect with social security, welfare, and accident insurance schemes.",
+    "benefits": [
+      "Free lifetime e-Shram UAN card recognized across states for welfare portability.",
+      "Linkage to accidental insurance cover (PMSBY) and central/state social security benefits."
+    ],
+    "eligibilitySummary": [
+      "Unorganised worker aged between 16 and 59 years.",
+      "Must not be a member of EPFO or ESIC or an income tax payer."
+    ],
+    "incomeNote": "Targeted at non-tax-paying unorganised workers (indicative cap ₹3,00,000).",
+    "stateApplicability": "All India",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": false }
+    ],
+    "applicationProcess": [
+      "Visit the official e-Shram portal or nearest CSC centre.",
+      "Complete self-registration with Aadhaar-linked mobile number and bank account details.",
+      "Download your e-Shram UAN card immediately."
+    ],
+    "officialUrl": "https://eshram.gov.in/",
+    "urlStatus": "verified",
+    "rules": {
+      "minAge": 16,
+      "maxAge": 59,
+      "states": ["All India"],
+      "maxAnnualIncome": 300000,
+      "requiredStatuses": ["Self-Employed / Unorganised", "Farmer", "Job Seeker"]
+    }
+  },
+  {
+    "id": "maharashtra-ladki-bahin",
+    "name": "Maharashtra Mukhyamantri Majhi Ladki Bahin Yojana (Sample Reference)",
+    "shortName": "Majhi Ladki Bahin (MH)",
+    "department": "Women and Child Development Department, Government of Maharashtra",
+    "level": "State",
+    "primaryCategory": "Women Empowerment",
+    "categories": ["State Government", "Women Empowerment", "Financial Assistance"],
+    "description": "State financial assistance initiative in Maharashtra designed to support economic independence, health, and nutrition of eligible women residents.",
+    "benefits": [
+      "Monthly direct financial assistance transferred to beneficiary bank accounts (verify latest state government notification for current disbursement amount)."
+    ],
+    "eligibilitySummary": [
+      "Female resident domiciled in Maharashtra.",
+      "Age between 21 and 65 years.",
+      "Annual family income must not exceed ₹2,50,000."
+    ],
+    "incomeNote": "Annual family income up to ₹2,50,000.",
+    "stateApplicability": "Maharashtra",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Maharashtra Domicile / Residence Proof", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Family Income Certificate", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Check latest state portal guidelines and Anganwadi / Setu Kendra enrolment instructions.",
+      "Submit domicile, income, and bank Aadhaar-seeding documents.",
+      "Confirm approval status through official Maharashtra WCD channels."
+    ],
+    "officialUrl": "",
+    "urlStatus": "unverified_sample",
+    "recordNotice": "Representative state scheme record — confirm current eligibility rules and official Maharashtra portal URL before applying.",
+    "rules": {
+      "minAge": 21,
+      "maxAge": 65,
+      "genders": ["Female"],
+      "states": ["Maharashtra"],
+      "maxAnnualIncome": 250000
+    }
+  },
+  {
+    "id": "maharashtra-mahadbt-scholarship",
+    "name": "Maharashtra MahaDBT Post-Matric Scholarship (Sample Reference)",
+    "shortName": "MahaDBT Scholarship (MH)",
+    "department": "Social Justice / OBC / Tribal Development Departments, Government of Maharashtra",
+    "level": "State",
+    "primaryCategory": "Student Scholarships",
+    "categories": ["State Government", "Student Scholarships"],
+    "description": "State scholarship portal consolidating tuition fee reimbursement and maintenance scholarships for Maharashtra-domiciled students in post-matric and higher education.",
+    "benefits": [
+      "Tuition fee and exam fee reimbursement for approved diploma, undergraduate, and postgraduate programmes.",
+      "Direct transfer to student Aadhaar-linked bank accounts."
+    ],
+    "eligibilitySummary": [
+      "Must be domiciled in Maharashtra and enrolled as a Student in post-10th education.",
+      "Applicable to eligible SC, ST, OBC, EWS, or Minority categories as per specific department rules.",
+      "Indicative family income limit up to ₹8,00,000 for EBC/OBC fee schemes (lower limits apply for certain sub-schemes)."
+    ],
+    "incomeNote": "Indicative family income threshold up to ₹8,00,000 (varies by category sub-scheme).",
+    "stateApplicability": "Maharashtra",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Maharashtra Domicile Certificate", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Family Income Certificate", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "Previous Academic Marksheet", "vaultCategory": "Marksheet", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Create applicant profile on the official Maharashtra MahaDBT portal.",
+      "Upload domicile, income, marksheet, and institution bonafide certificates.",
+      "Submit scheme application for college and district scrutiny."
+    ],
+    "officialUrl": "",
+    "urlStatus": "unverified_sample",
+    "recordNotice": "Representative state scheme record — verify exact category caps and official Maharashtra MahaDBT URL directly.",
+    "rules": {
+      "minAge": 15,
+      "maxAge": 32,
+      "states": ["Maharashtra"],
+      "maxAnnualIncome": 800000,
+      "minEducationLevel": "10th Pass",
+      "requiredStatuses": ["Student"],
+      "socialCategories": ["OBC", "SC", "ST", "EWS", "Minority"],
+      "strictSocialCategory": true
+    }
+  },
+  {
+    "id": "karnataka-yuva-nidhi",
+    "name": "Karnataka Yuva Nidhi Unemployment Assistance (Sample Reference)",
+    "shortName": "Yuva Nidhi (KA)",
+    "department": "Department of Skill Development, Entrepreneurship & Livelihood, Government of Karnataka",
+    "level": "State",
+    "primaryCategory": "Employment",
+    "categories": ["State Government", "Employment", "Financial Assistance"],
+    "description": "State financial support programme in Karnataka providing temporary monthly assistance to recent unemployed graduates and diploma holders while they seek employment or upskill.",
+    "benefits": [
+      "Monthly unemployment assistance allowance for eligible graduates and diploma holders for up to 24 months or until employed.",
+      "Access to state skill development and placement initiatives."
+    ],
+    "eligibilitySummary": [
+      "Domiciled in Karnataka.",
+      "Completed Diploma/ITI or Undergraduate/Postgraduate degree and currently seeking employment.",
+      "Must not be pursuing higher studies full-time or currently employed."
+    ],
+    "incomeNote": "Verify current state income/tax exclusion rules on Karnataka Seva Sindhu portal.",
+    "stateApplicability": "Karnataka",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Karnataka Domicile Certificate", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Degree / Diploma Marksheet", "vaultCategory": "Marksheet", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Visit the official Karnataka Seva Sindhu Guarantee Services portal or Grama One / Bangalore One centre.",
+      "Verify degree/diploma registration details and submit self-declaration of unemployment.",
+      "Complete monthly self-verification as required."
+    ],
+    "officialUrl": "",
+    "urlStatus": "unverified_sample",
+    "recordNotice": "Representative state scheme record — confirm qualifying graduation batch years and portal URL on official Karnataka government websites.",
+    "rules": {
+      "minAge": 18,
+      "maxAge": 35,
+      "states": ["Karnataka"],
+      "minEducationLevel": "Diploma / ITI",
+      "requiredStatuses": ["Job Seeker"]
+    }
+  },
+  {
+    "id": "tamil-nadu-pudhumai-penn",
+    "name": "Tamil Nadu Moovalur Ramamirtham Ammaiyar Pudhumai Penn Scheme (Sample Reference)",
+    "shortName": "Pudhumai Penn (TN)",
+    "department": "Department of Social Welfare & Women Empowerment, Government of Tamil Nadu",
+    "level": "State",
+    "primaryCategory": "Women Empowerment",
+    "categories": ["State Government", "Women Empowerment", "Student Scholarships"],
+    "description": "State higher education incentive scheme supporting female students in Tamil Nadu who studied in government schools from Classes 6 to 12 to pursue college education.",
+    "benefits": [
+      "Monthly financial assistance of ₹1,000 credited directly to the student's bank account until completion of first undergraduate/diploma course."
+    ],
+    "eligibilitySummary": [
+      "Female student domiciled in Tamil Nadu.",
+      "Enrolled in Diploma/ITI or Undergraduate higher education after completing Classes 6–12 in eligible Tamil Nadu government schools."
+    ],
+    "incomeNote": "No annual family income limit under standard scheme criteria (confirm latest state guidelines).",
+    "stateApplicability": "Tamil Nadu",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "10th & 12th Marksheet", "vaultCategory": "Marksheet", "mandatory": true },
+      { "label": "Tamil Nadu Domicile / School Study Certificate", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Apply through your college nodal officer on the Tamil Nadu higher education scholarship portal.",
+      "Verify EMIS school study record and college enrolment.",
+      "Receive monthly DBT disbursement upon institutional verification."
+    ],
+    "officialUrl": "",
+    "urlStatus": "unverified_sample",
+    "recordNotice": "Representative state scheme record — verify EMIS eligibility criteria and current Tamil Nadu portal URL directly.",
+    "rules": {
+      "minAge": 16,
+      "maxAge": 26,
+      "genders": ["Female"],
+      "states": ["Tamil Nadu"],
+      "allowedEducationLevels": ["12th Pass", "Diploma / ITI", "Undergraduate"],
+      "requiredStatuses": ["Student"]
+    }
+  },
+  {
+    "id": "up-kanya-sumangala",
+    "name": "Uttar Pradesh Mukhyamantri Kanya Sumangala Yojana (Sample Reference)",
+    "shortName": "Kanya Sumangala (UP)",
+    "department": "Department of Women and Child Development, Government of Uttar Pradesh",
+    "level": "State",
+    "primaryCategory": "Women Empowerment",
+    "categories": ["State Government", "Women Empowerment", "Student Scholarships", "Financial Assistance"],
+    "description": "Staged financial grant programme in Uttar Pradesh promoting health, schooling, and higher education for girl children from low-income families.",
+    "benefits": [
+      "Stage-wise conditional financial grants across key milestones including Class 12 graduation and admission into degree or diploma programmes."
+    ],
+    "eligibilitySummary": [
+      "Female resident permanently domiciled in Uttar Pradesh.",
+      "Annual family income must not exceed ₹3,00,000.",
+      "Maximum two girl children per family as per scheme guidelines."
+    ],
+    "incomeNote": "Annual family income up to ₹3,00,000.",
+    "stateApplicability": "Uttar Pradesh",
+    "requiredDocuments": [
+      { "label": "Identity Proof (Aadhaar)", "vaultCategory": "Aadhaar", "mandatory": true },
+      { "label": "Uttar Pradesh Domicile Certificate", "vaultCategory": "Domicile", "mandatory": true },
+      { "label": "Family Income Certificate", "vaultCategory": "Income Certificate", "mandatory": true },
+      { "label": "Academic Marksheet / Admission Proof", "vaultCategory": "Marksheet", "mandatory": true },
+      { "label": "Passport Size Photograph", "vaultCategory": "Photograph", "mandatory": true }
+    ],
+    "applicationProcess": [
+      "Register on the official Uttar Pradesh Women & Child Development portal.",
+      "Select the applicable educational stage and upload domicile, income, and academic certificates.",
+      "Track verification through district probation officer."
+    ],
+    "officialUrl": "",
+    "urlStatus": "unverified_sample",
+    "recordNotice": "Representative state scheme record — confirm current grant amounts and official UP government URL before submitting.",
+    "rules": {
+      "minAge": 5,
+      "maxAge": 25,
+      "genders": ["Female"],
+      "states": ["Uttar Pradesh"],
+      "maxAnnualIncome": 300000,
+      "requiredStatuses": ["Student"]
+    }
+  }
+]
